@@ -1,0 +1,148 @@
+* {
+    margin: 0;
+}
+
+body{
+    background-color: rgb(248, 235, 220);
+}
+
+.header {
+    width: auto;
+    height: 50px;
+    background-color: rgb(156, 155, 155);
+
+}
+
+.hed {
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+
+}
+
+button {
+    width: 130px;
+    border-radius: 5px;
+    background-color: rgb(243, 200, 205);
+    color: red;
+}
+
+
+.container{
+    display: flex ;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.text {
+    width: 400px;
+    display: flex;
+justify-content: center;
+align-items: start;
+flex-direction: column;
+}
+
+.block-img {
+    display: flex;
+    justify-content: end;
+
+}
+
+.bot{
+    color: white;
+    background-color: orange;
+    width: 150px;
+    height: 40px;
+    margin-top: 50px ;
+}
+
+.bob{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 100px;
+    align-items: center;
+    flex-direction: column;
+}
+
+.hh2{
+    color: rgb(255, 166, 0);
+}
+
+.dap{
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 150px;
+
+}
+
+.box-1{
+    width: 300px;
+    height: 400px;
+    background-color: white;
+    display: flex;
+    justify-content:center ;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 15px;
+    
+}
+.box-2{
+    width: 300px;
+    height: 400px;
+    background-color: white;
+      display: flex;
+    justify-content:center ;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 15px;
+}
+
+.box-3{
+    width: 300px;
+    height: 400px;
+    background-color: white;
+    display: flex;
+    justify-content:center ;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 15px;
+    
+}
+
+.boxx{
+    margin-top: 50px;
+    margin-right: 150px;
+}
+
+.texx{
+    margin-top: 20px;
+}
+
+.butt{
+    width: 150px;
+    height: 30px;
+    border-radius: 5px;
+    background-color: white;
+    border: 2px solid orange;
+    margin-top: 100px;
+    font-size: 18px;
+    color: orange;
+}
+
+p{
+    color: rgb(171, 171, 171);
+}
+
+.buuut{
+    width: 150px;
+    height: 30px;
+    border-radius: 5px;
+    background-color: orange;
+    font-size: 18px;
+    color: white;
+    margin-top: 100px;
+}
+
+li::marker{
+    color: orange;
+}
